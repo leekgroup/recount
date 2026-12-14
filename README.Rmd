@@ -92,13 +92,8 @@ This package was developed using `r BiocStyle::Biocpkg('biocthis')`.
 | --- | --- | --- | --- |
 | <a href="http://www.langmead-lab.org/"><img src="http://www.langmead-lab.org/wp-content/uploads/2014/01/Screen-Shot-2014-02-02-at-5.20.13-PM-1024x199.png" width="250px"></a> | <a href="https://www.libd.org/"><img src="http://lcolladotor.github.io/img/LIBD_logo.jpg" width="250px"></a> | <a href="http://nellore.bio/"><img src="https://seekvectorlogo.net/wp-content/uploads/2018/08/oregon-health-science-university-ohsu-vector-logo.png" width="250px"></a> | <a href="https://www.sciserver.org/"><img src="https://skyserver.sdss.org/dr14/en/images/sciserver_logo_inverted_vertical.png" width="250px"></a> |
 
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-78422749-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+## Where our visitors come from
 
-  gtag('config', 'UA-78422749-1');
-</script>
+The number of visitors to the `recount2` websites (this website and the [recount2 website](https://jhubiostatistics.shinyapps.io/recount/)) by country, from Google Analytics. You can also open the [full report](https://datastudio.google.com/reporting/20a077bb-0e3d-4e26-81ac-6c8a2883de38).
 
+<iframe src="https://datastudio.google.com/embed/reporting/20a077bb-0e3d-4e26-81ac-6c8a2883de38/page/fMUFG" title="Visitors to the recount2 websites by country" loading="lazy" style="width: 100%; aspect-ratio: 1000 / 450; border: 0;" allowfullscreen sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>
