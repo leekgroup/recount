@@ -1,3 +1,23 @@
 url: https://leekgroup.github.io/recount/
 
 destination: docs
+
+template:
+  includes:
+    ## Google Analytics for the recount2 GA4 property (G-3TH8324PW3), which
+    ## replaces the Universal Analytics tag (UA-78422749-1) that Google stopped
+    ## processing in July 2023. It's not loaded when you preview the website
+    ## on your computer.
+    in_header: |
+      <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        if (['', 'localhost', '127.0.0.1', '[::1]'].indexOf(window.location.hostname) === -1) {
+          gtag('js', new Date());
+          gtag('config', 'G-3TH8324PW3');
+          var gtagScript = document.createElement('script');
+          gtagScript.async = true;
+          gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-3TH8324PW3';
+          document.head.appendChild(gtagScript);
+        }
+      </script>
