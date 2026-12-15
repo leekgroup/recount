@@ -1,3 +1,13 @@
+# recount 1.40.3
+
+INTERNAL
+
+* Wrote each `roxygen2` import tag on its own line. `roxygen2` 8 ignores
+unindented continuation lines of a multi-line `@import` tag. The packages on
+the continuation line in `coverage_matrix()`'s documentation were also
+imported elsewhere, so the `NAMESPACE` did not change, but this prevents
+future losses.
+
 # recount 1.40.2
 
 SIGNIFICANT USER-VISIBLE CHANGES
