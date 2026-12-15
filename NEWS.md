@@ -1,3 +1,10 @@
+# recount 1.40.2
+
+SIGNIFICANT USER-VISIBLE CHANGES
+
+* Added Nicholas J. Eagles (@Nick-Eagles) as a contributor (`ctb`). Nick
+helps maintain `recount`.
+
 # recount 1.40.1
 
 * This release version has the same code as the development version 1.41.3,
