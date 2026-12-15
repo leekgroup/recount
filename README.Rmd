@@ -81,16 +81,16 @@ This package was developed using `r BiocStyle::Biocpkg('biocthis')`.
 ## Teams involved
 
 * [Jeff Leek's lab at JHBSPH Biostatistics Department](http://jtleek.com/),
-* [Ben Langmead's lab at JHU Computer Science](http://www.langmead-lab.org/),
+* [Ben Langmead's lab at JHU Computer Science](https://www.langmead-lab.org/),
 * [Kasper Daniel Hansen's lab at JHBSPH Biostatistics Department](https://www.hansenlab.org/),
 * [Leonardo Collado-Torres](http://lcolladotor.github.io/) and [Andrew E. Jaffe](http://aejaffe.com/) from [LIBD](https://www.libd.org/),
-* [Abhinav Nellore's lab at OHSU](http://nellore.bio/),
+* [Abhinav Nellore](https://github.com/nellore),
 * Data hosted by [SciServer at JHU](https://www.sciserver.org/).
 
 
-| | | | |
-| --- | --- | --- | --- |
-| <a href="http://www.langmead-lab.org/"><img src="http://www.langmead-lab.org/wp-content/uploads/2014/01/Screen-Shot-2014-02-02-at-5.20.13-PM-1024x199.png" width="250px"></a> | <a href="https://www.libd.org/"><img src="http://lcolladotor.github.io/img/LIBD_logo.jpg" width="250px"></a> | <a href="http://nellore.bio/"><img src="https://seekvectorlogo.net/wp-content/uploads/2018/08/oregon-health-science-university-ohsu-vector-logo.png" width="250px"></a> | <a href="https://www.sciserver.org/"><img src="https://skyserver.sdss.org/dr14/en/images/sciserver_logo_inverted_vertical.png" width="250px"></a> |
+| | | |
+| --- | --- | --- |
+| <a href="https://www.langmead-lab.org/"><img src="https://raw.githubusercontent.com/LieberInstitute/recount3-docs/master/logos/hopkins.png" width="250px"></a> | <a href="https://www.libd.org/"><img src="http://lcolladotor.github.io/img/LIBD_logo.jpg" width="250px"></a> | <a href="https://www.sciserver.org/"><img src="https://skyserver.sdss.org/dr14/en/images/sciserver_logo_inverted_vertical.png" width="250px"></a> |
 
 ## Where our visitors come from
 
