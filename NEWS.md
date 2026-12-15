@@ -1,3 +1,13 @@
+# recount 1.40.4
+
+MINOR IMPROVEMENTS
+
+* Fixed broken images and links in the README. The Langmead lab logo no longer
+exists, so the README now uses the Johns Hopkins logo, as in `recount3` and
+`megadepth`. Abhinav Nellore is no longer at OHSU and <http://nellore.bio/> no
+longer exists, so the README now links to his GitHub profile and no longer shows
+the OHSU logo.
+
 # recount 1.40.3
 
 INTERNAL
