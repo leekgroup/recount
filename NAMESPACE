@@ -32,7 +32,9 @@ import(rentrez)
 importFrom(RCurl,url.exists)
 importFrom(methods,is)
 importFrom(stats,runif)
-importFrom(utils,browseURL)
-importFrom(utils,read.table)
+importFrom(utils,
+  browseURL,
+  read.table
+)
 importMethodsFrom(rtracklayer,import)
 importMethodsFrom(rtracklayer,import.bw)

@@ -14,7 +14,8 @@ Explore and download data from the recount project available at https://jhubiost
 Useful links:
 \itemize{
   \item \url{https://github.com/leekgroup/recount}
-  \item Report bugs at \url{https://support.bioconductor.org/t/recount/}
+  \item \url{https://leekgroup.github.io/recount/}
+  \item Report bugs at \url{https://support.bioconductor.org/tag/recount}
 }
 
 }
@@ -23,6 +24,7 @@ Useful links:
 
 Authors:
 \itemize{
+  \item Leonardo Collado-Torres \email{lcolladotor@gmail.com} (\href{https://orcid.org/0000-0003-2140-308X}{ORCID})
   \item Jeffrey T. Leek \email{jtleek@gmail.com} (\href{https://orcid.org/0000-0002-2873-2671}{ORCID}) [thesis advisor]
 }
 
@@ -35,6 +37,7 @@ Other contributors:
   \item Shannon E. Ellis \email{sellis18@jhmi.edu} (\href{https://orcid.org/0000-0002-9231-0481}{ORCID}) [contributor]
   \item Kasper Daniel Hansen \email{kasperdanielhansen@gmail.com} (\href{https://orcid.org/0000-0003-0086-0687}{ORCID}) [contributor]
   \item Ben Langmead \email{langmea@cs.jhu.edu} (\href{https://orcid.org/0000-0003-2437-1976}{ORCID}) [contributor]
+  \item Nicholas Eagles \email{nickeagles77@gmail.com} (\href{https://orcid.org/0000-0002-9808-5254}{ORCID}) [contributor]
 }
 
 }

@@ -1,3 +1,10 @@
+# recount 1.41.4
+
+SIGNIFICANT USER-VISIBLE CHANGES
+
+* Added Nicholas J. Eagles (@Nick-Eagles) as a contributor (`ctb`). Nick
+helps maintain `recount`.
+
 # recount 1.41.3
 
 BUG FIXES
