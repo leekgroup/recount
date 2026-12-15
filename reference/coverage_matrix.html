@@ -30,7 +30,7 @@ reads for a given SRA study."><meta property="og:image" content="https://leekgro
       </button>
       <span class="navbar-brand">
         <a class="navbar-link" href="../index.html">recount</a>
-        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">1.41.4</span>
+        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">1.41.5</span>
       </span>
     </div>
 
@@ -207,9 +207,9 @@ Note that you will need to run <a href="scale_counts.html">scale_counts</a> afte
     <div class="sourceCode"><pre class="sourceCode r"><code><span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co">## Workaround for https://github.com/lawremi/rtracklayer/issues/83</span></span></span>
 <span class="r-in"><span><span class="fu"><a href="download_study.html">download_study</a></span><span class="op">(</span><span class="st">"SRP002001"</span>, type <span class="op">=</span> <span class="st">"mean"</span><span class="op">)</span></span></span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:40:33 downloading file mean_SRP002001.bw to <span style="color: #0000BB;">SRP002001/bw</span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">ℹ</span> 2026-12-15 15:22:48 downloading file mean_SRP002001.bw to <span style="color: #0000BB;">SRP002001/bw</span></span>
 <span class="r-in"><span><span class="fu"><a href="download_study.html">download_study</a></span><span class="op">(</span><span class="st">"SRP002001"</span>, type <span class="op">=</span> <span class="st">"samples"</span><span class="op">)</span></span></span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:40:34 downloading file SRR036661.bw to <span style="color: #0000BB;">SRP002001/bw</span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">ℹ</span> 2026-12-15 15:22:51 downloading file SRR036661.bw to <span style="color: #0000BB;">SRP002001/bw</span></span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co">## Define expressed regions for study DRP002835, chrY</span></span></span>
 <span class="r-in"><span><span class="va">regions</span> <span class="op">&lt;-</span> <span class="fu"><a href="expressed_regions.html">expressed_regions</a></span><span class="op">(</span><span class="st">"SRP002001"</span>, <span class="st">"chrY"</span>,</span></span>
@@ -217,20 +217,20 @@ Note that you will need to run <a href="scale_counts.html">scale_counts</a> afte
 <span class="r-in"><span>    maxClusterGap <span class="op">=</span> <span class="fl">3000L</span>,</span></span>
 <span class="r-in"><span>    outdir <span class="op">=</span> <span class="st">"SRP002001"</span></span></span>
 <span class="r-in"><span><span class="op">)</span></span></span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 05:40:34.938413 loadCoverage: loading BigWig file SRP002001/bw/mean_SRP002001.bw</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 05:40:35.012854 loadCoverage: applying the cutoff to the merged data</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 05:40:35.026268 filterData: originally there were 57227415 rows, now there are 57227415 rows. Meaning that 0 percent was filtered.</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 05:40:35.029739 findRegions: identifying potential segments</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 05:40:35.03416 findRegions: segmenting information</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 05:40:35.034783 .getSegmentsRle: segmenting with cutoff(s) 5</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 05:40:35.052982 findRegions: identifying candidate regions</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 05:40:36.422206 findRegions: identifying region clusters</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 15:22:52.91318 loadCoverage: loading BigWig file SRP002001/bw/mean_SRP002001.bw</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 15:22:53.013931 loadCoverage: applying the cutoff to the merged data</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 15:22:53.031237 filterData: originally there were 57227415 rows, now there are 57227415 rows. Meaning that 0 percent was filtered.</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 15:22:53.035654 findRegions: identifying potential segments</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 15:22:53.041676 findRegions: segmenting information</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 15:22:53.042434 .getSegmentsRle: segmenting with cutoff(s) 5</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 15:22:53.06818 findRegions: identifying candidate regions</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 15:22:54.365695 findRegions: identifying region clusters</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co">## Now calculate the coverage matrix for this study</span></span></span>
 <span class="r-in"><span><span class="va">rse</span> <span class="op">&lt;-</span> <span class="fu">coverage_matrix</span><span class="op">(</span><span class="st">"SRP002001"</span>, <span class="st">"chrY"</span>, <span class="va">regions</span>, outdir <span class="op">=</span> <span class="st">"SRP002001"</span><span class="op">)</span></span></span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:40:36 downloading file SRP002001.tsv to <span style="color: #0000BB;">SRP002001</span></span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 05:40:37.171142 railMatrix: processing regions 1 to 744</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 05:40:37.184026 railMatrix: processing file SRP002001/bw/SRR036661.bw</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">ℹ</span> 2026-12-15 15:22:54 downloading file SRP002001.tsv to <span style="color: #0000BB;">SRP002001</span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 15:22:55.385635 railMatrix: processing regions 1 to 744</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 15:22:55.402477 railMatrix: processing file SRP002001/bw/SRR036661.bw</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co">## One row per region</span></span></span>
 <span class="r-in"><span><span class="fu"><a href="https://rdrr.io/r/base/identical.html" class="external-link">identical</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/length.html" class="external-link">length</a></span><span class="op">(</span><span class="va">regions</span><span class="op">)</span>, <span class="fu"><a href="https://rdrr.io/r/base/nrow.html" class="external-link">nrow</a></span><span class="op">(</span><span class="va">rse</span><span class="op">)</span><span class="op">)</span></span></span>

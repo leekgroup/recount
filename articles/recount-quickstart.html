@@ -43,7 +43,7 @@
       </button>
       <span class="navbar-brand">
         <a class="navbar-link" href="../index.html">recount</a>
-        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">1.41.4</span>
+        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">1.41.5</span>
       </span>
     </div>
 
@@ -228,7 +228,7 @@ to cite the package and the overall approach. Thank you!</p>
 <span><span class="co">##   Jaffe AE, Langmead B, Leek JT (2026). _Explore and download data from</span></span>
 <span><span class="co">##   the recount project_. doi:10.18129/B9.bioc.recount</span></span>
 <span><span class="co">##   &lt;https://doi.org/10.18129/B9.bioc.recount&gt;.</span></span>
-<span><span class="co">##   https://github.com/leekgroup/recount - R package version 1.41.4,</span></span>
+<span><span class="co">##   https://github.com/leekgroup/recount - R package version 1.41.5,</span></span>
 <span><span class="co">##   &lt;http://www.bioconductor.org/packages/recount&gt;.</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">##   Frazee AC, Langmead B, Leek JT (2011). "ReCount: A multi-experiment</span></span>
@@ -469,7 +469,7 @@ described in the <em>Annotation</em> section further down.</p>
 <div class="sourceCode" id="cb11"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Download the gene-level RangedSummarizedExperiment data</span></span>
 <span><span class="fu"><a href="../reference/download_study.html">download_study</a></span><span class="op">(</span><span class="va">project_info</span><span class="op">$</span><span class="va">project</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:41:09 downloading file rse_gene.Rdata to</span></span>
+<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 15:23:31 downloading file rse_gene.Rdata to</span></span>
 <span><span class="co">## <span style="color: #0000BB;">SRP009615</span></span></span></code></pre>
 <div class="sourceCode" id="cb13"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Load the data</span></span>
@@ -868,36 +868,36 @@ shown below for the same study we studied earlier.</p>
 <span><span class="co">## 2024-05-20 this doesn't seem to be working well. So this is a workaround to</span></span>
 <span><span class="co">## issue https://github.com/lawremi/rtracklayer/issues/83</span></span>
 <span><span class="fu"><a href="../reference/download_study.html">download_study</a></span><span class="op">(</span><span class="st">"SRP009615"</span>, type <span class="op">=</span> <span class="st">"mean"</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:41:29 downloading file mean_SRP009615.bw to</span></span>
+<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 15:23:56 downloading file mean_SRP009615.bw to</span></span>
 <span><span class="co">## <span style="color: #0000BB;">SRP009615/bw</span></span></span></code></pre>
 <div class="sourceCode" id="cb60"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/download_study.html">download_study</a></span><span class="op">(</span><span class="st">"SRP009615"</span>, type <span class="op">=</span> <span class="st">"samples"</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:41:45 downloading file SRR387777.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
-<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:41:47 downloading file SRR387778.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
-<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:41:49 downloading file SRR387779.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
-<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:41:51 downloading file SRR387780.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
-<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:41:53 downloading file SRR389077.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
-<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:41:54 downloading file SRR389078.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
-<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:41:56 downloading file SRR389079.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
-<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:41:58 downloading file SRR389080.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
-<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:42:00 downloading file SRR389081.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
-<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:42:02 downloading file SRR389082.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
-<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:42:03 downloading file SRR389083.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
-<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:42:05 downloading file SRR389084.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span></code></pre>
+<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 15:24:29 downloading file SRR387777.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 15:24:32 downloading file SRR387778.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 15:24:35 downloading file SRR387779.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 15:24:37 downloading file SRR387780.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 15:24:40 downloading file SRR389077.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 15:24:41 downloading file SRR389078.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 15:24:43 downloading file SRR389079.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 15:24:46 downloading file SRR389080.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 15:24:49 downloading file SRR389081.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 15:24:51 downloading file SRR389082.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 15:24:53 downloading file SRR389083.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 15:24:55 downloading file SRR389084.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span></code></pre>
 <div class="sourceCode" id="cb62"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Define expressed regions for study SRP009615, only for chromosome Y</span></span>
 <span><span class="va">regions</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/expressed_regions.html">expressed_regions</a></span><span class="op">(</span><span class="st">"SRP009615"</span>, <span class="st">"chrY"</span>,</span>
 <span>    cutoff <span class="op">=</span> <span class="fl">5L</span>,</span>
 <span>    maxClusterGap <span class="op">=</span> <span class="fl">3000L</span>, outdir <span class="op">=</span> <span class="st">"SRP009615"</span></span>
 <span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## 2026-12-15 05:42:07.356391 loadCoverage: loading BigWig file SRP009615/bw/mean_SRP009615.bw</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 05:42:07.46145 loadCoverage: applying the cutoff to the merged data</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 05:42:07.607594 filterData: originally there were 57227415 rows, now there are 57227415 rows. Meaning that 0 percent was filtered.</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 05:42:07.611517 findRegions: identifying potential segments</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 05:42:07.61593 findRegions: segmenting information</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 05:42:07.616458 .getSegmentsRle: segmenting with cutoff(s) 5</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 05:42:07.654945 findRegions: identifying candidate regions</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 05:42:09.179473 findRegions: identifying region clusters</span></span></code></pre>
+<pre><code><span><span class="co">## 2026-12-15 15:24:57.606422 loadCoverage: loading BigWig file SRP009615/bw/mean_SRP009615.bw</span></span></code></pre>
+<pre><code><span><span class="co">## 2026-12-15 15:24:57.742621 loadCoverage: applying the cutoff to the merged data</span></span></code></pre>
+<pre><code><span><span class="co">## 2026-12-15 15:24:57.928469 filterData: originally there were 57227415 rows, now there are 57227415 rows. Meaning that 0 percent was filtered.</span></span></code></pre>
+<pre><code><span><span class="co">## 2026-12-15 15:24:57.93309 findRegions: identifying potential segments</span></span></code></pre>
+<pre><code><span><span class="co">## 2026-12-15 15:24:57.939136 findRegions: segmenting information</span></span></code></pre>
+<pre><code><span><span class="co">## 2026-12-15 15:24:57.939804 .getSegmentsRle: segmenting with cutoff(s) 5</span></span></code></pre>
+<pre><code><span><span class="co">## 2026-12-15 15:24:57.989404 findRegions: identifying candidate regions</span></span></code></pre>
+<pre><code><span><span class="co">## 2026-12-15 15:24:59.441587 findRegions: identifying region clusters</span></span></code></pre>
 <div class="sourceCode" id="cb71"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Briefly explore the resulting regions</span></span>
 <span><span class="va">regions</span></span></code></pre></div>
@@ -945,34 +945,34 @@ object.</p>
 <div class="sourceCode" id="cb73"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Compute coverage matrix for study SRP009615, only for chromosome Y</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/system.time.html" class="external-link">system.time</a></span><span class="op">(</span><span class="va">rse_ER</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/coverage_matrix.html">coverage_matrix</a></span><span class="op">(</span><span class="st">"SRP009615"</span>, <span class="st">"chrY"</span>, <span class="va">regions</span>, outdir <span class="op">=</span> <span class="st">"SRP009615"</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:42:10 downloading file SRP009615.tsv to <span style="color: #0000BB;">SRP009615</span></span></span>
-<span><span class="co">## 2026-12-15 05:42:11.315587 railMatrix: processing regions 1 to 808</span></span>
+<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 15:25:00 downloading file SRP009615.tsv to <span style="color: #0000BB;">SRP009615</span></span></span>
+<span><span class="co">## 2026-12-15 15:25:01.778937 railMatrix: processing regions 1 to 808</span></span>
 <span><span class="co">## </span></span>
-<span><span class="co">## 2026-12-15 05:42:11.328246 railMatrix: processing file SRP009615/bw/SRR387777.bw</span></span>
+<span><span class="co">## 2026-12-15 15:25:01.800758 railMatrix: processing file SRP009615/bw/SRR387777.bw</span></span>
 <span><span class="co">## </span></span>
-<span><span class="co">## 2026-12-15 05:42:11.443955 railMatrix: processing file SRP009615/bw/SRR387778.bw</span></span>
+<span><span class="co">## 2026-12-15 15:25:01.966994 railMatrix: processing file SRP009615/bw/SRR387778.bw</span></span>
 <span><span class="co">## </span></span>
-<span><span class="co">## 2026-12-15 05:42:11.52414 railMatrix: processing file SRP009615/bw/SRR387779.bw</span></span>
+<span><span class="co">## 2026-12-15 15:25:02.086152 railMatrix: processing file SRP009615/bw/SRR387779.bw</span></span>
 <span><span class="co">## </span></span>
-<span><span class="co">## 2026-12-15 05:42:11.611911 railMatrix: processing file SRP009615/bw/SRR387780.bw</span></span>
+<span><span class="co">## 2026-12-15 15:25:02.191267 railMatrix: processing file SRP009615/bw/SRR387780.bw</span></span>
 <span><span class="co">## </span></span>
-<span><span class="co">## 2026-12-15 05:42:11.696826 railMatrix: processing file SRP009615/bw/SRR389077.bw</span></span>
+<span><span class="co">## 2026-12-15 15:25:02.295861 railMatrix: processing file SRP009615/bw/SRR389077.bw</span></span>
 <span><span class="co">## </span></span>
-<span><span class="co">## 2026-12-15 05:42:11.780638 railMatrix: processing file SRP009615/bw/SRR389078.bw</span></span>
+<span><span class="co">## 2026-12-15 15:25:02.39862 railMatrix: processing file SRP009615/bw/SRR389078.bw</span></span>
 <span><span class="co">## </span></span>
-<span><span class="co">## 2026-12-15 05:42:11.868416 railMatrix: processing file SRP009615/bw/SRR389079.bw</span></span>
+<span><span class="co">## 2026-12-15 15:25:02.507018 railMatrix: processing file SRP009615/bw/SRR389079.bw</span></span>
 <span><span class="co">## </span></span>
-<span><span class="co">## 2026-12-15 05:42:11.950655 railMatrix: processing file SRP009615/bw/SRR389080.bw</span></span>
+<span><span class="co">## 2026-12-15 15:25:02.606816 railMatrix: processing file SRP009615/bw/SRR389080.bw</span></span>
 <span><span class="co">## </span></span>
-<span><span class="co">## 2026-12-15 05:42:12.043744 railMatrix: processing file SRP009615/bw/SRR389081.bw</span></span>
+<span><span class="co">## 2026-12-15 15:25:02.715147 railMatrix: processing file SRP009615/bw/SRR389081.bw</span></span>
 <span><span class="co">## </span></span>
-<span><span class="co">## 2026-12-15 05:42:12.125223 railMatrix: processing file SRP009615/bw/SRR389082.bw</span></span>
+<span><span class="co">## 2026-12-15 15:25:02.811854 railMatrix: processing file SRP009615/bw/SRR389082.bw</span></span>
 <span><span class="co">## </span></span>
-<span><span class="co">## 2026-12-15 05:42:12.202007 railMatrix: processing file SRP009615/bw/SRR389083.bw</span></span>
+<span><span class="co">## 2026-12-15 15:25:02.906542 railMatrix: processing file SRP009615/bw/SRR389083.bw</span></span>
 <span><span class="co">## </span></span>
-<span><span class="co">## 2026-12-15 05:42:12.28794 railMatrix: processing file SRP009615/bw/SRR389084.bw</span></span></code></pre>
+<span><span class="co">## 2026-12-15 15:25:03.011748 railMatrix: processing file SRP009615/bw/SRR389084.bw</span></span></code></pre>
 <pre><code><span><span class="co">##    user  system elapsed </span></span>
-<span><span class="co">##   1.052   0.077   1.809</span></span></code></pre>
+<span><span class="co">##   1.368   0.075   2.334</span></span></code></pre>
 <div class="sourceCode" id="cb76"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Explore the RSE a bit</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/dim.html" class="external-link">dim</a></span><span class="op">(</span><span class="va">rse_ER</span><span class="op">)</span></span></code></pre></div>
@@ -1210,7 +1210,7 @@ whole <code>rse_exon</code> object.</p>
 <div class="sourceCode" id="cb100"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Get the rse_exon object for study SRP009615</span></span>
 <span><span class="fu"><a href="../reference/download_study.html">download_study</a></span><span class="op">(</span><span class="st">"SRP009615"</span>, type <span class="op">=</span> <span class="st">"rse-exon"</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:42:14 downloading file rse_exon.Rdata to</span></span>
+<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 15:25:05 downloading file rse_exon.Rdata to</span></span>
 <span><span class="co">## <span style="color: #0000BB;">SRP009615</span></span></span></code></pre>
 <div class="sourceCode" id="cb102"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/load.html" class="external-link">load</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/file.path.html" class="external-link">file.path</a></span><span class="op">(</span><span class="st">"SRP009615"</span>, <span class="st">"rse_exon.Rdata"</span><span class="op">)</span><span class="op">)</span></span>
@@ -1290,19 +1290,19 @@ package.</p>
 <span><span class="va">exonRSE</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/coverage_matrix.html">coverage_matrix</a></span><span class="op">(</span><span class="st">"SRP009615"</span>, <span class="st">"chrY"</span>, <span class="fu"><a href="https://rdrr.io/pkg/BiocGenerics/man/unlist.html" class="external-link">unlist</a></span><span class="op">(</span><span class="va">exons_chrY</span><span class="op">)</span>,</span>
 <span>    chunksize <span class="op">=</span> <span class="fl">3000</span>, outdir <span class="op">=</span> <span class="st">"SRP009615"</span></span>
 <span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## 2026-12-15 05:42:24.958872 railMatrix: processing regions 1 to 2562</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 05:42:24.963742 railMatrix: processing file SRP009615/bw/SRR387777.bw</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 05:42:25.133333 railMatrix: processing file SRP009615/bw/SRR387778.bw</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 05:42:25.284271 railMatrix: processing file SRP009615/bw/SRR387779.bw</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 05:42:25.444415 railMatrix: processing file SRP009615/bw/SRR387780.bw</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 05:42:25.606999 railMatrix: processing file SRP009615/bw/SRR389077.bw</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 05:42:25.772449 railMatrix: processing file SRP009615/bw/SRR389078.bw</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 05:42:25.941743 railMatrix: processing file SRP009615/bw/SRR389079.bw</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 05:42:26.090719 railMatrix: processing file SRP009615/bw/SRR389080.bw</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 05:42:26.25756 railMatrix: processing file SRP009615/bw/SRR389081.bw</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 05:42:26.398175 railMatrix: processing file SRP009615/bw/SRR389082.bw</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 05:42:26.5371 railMatrix: processing file SRP009615/bw/SRR389083.bw</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 05:42:26.697035 railMatrix: processing file SRP009615/bw/SRR389084.bw</span></span></code></pre>
+<pre><code><span><span class="co">## 2026-12-15 15:25:17.986525 railMatrix: processing regions 1 to 2562</span></span></code></pre>
+<pre><code><span><span class="co">## 2026-12-15 15:25:17.995079 railMatrix: processing file SRP009615/bw/SRR387777.bw</span></span></code></pre>
+<pre><code><span><span class="co">## 2026-12-15 15:25:18.212036 railMatrix: processing file SRP009615/bw/SRR387778.bw</span></span></code></pre>
+<pre><code><span><span class="co">## 2026-12-15 15:25:18.396723 railMatrix: processing file SRP009615/bw/SRR387779.bw</span></span></code></pre>
+<pre><code><span><span class="co">## 2026-12-15 15:25:18.588819 railMatrix: processing file SRP009615/bw/SRR387780.bw</span></span></code></pre>
+<pre><code><span><span class="co">## 2026-12-15 15:25:18.785542 railMatrix: processing file SRP009615/bw/SRR389077.bw</span></span></code></pre>
+<pre><code><span><span class="co">## 2026-12-15 15:25:18.987414 railMatrix: processing file SRP009615/bw/SRR389078.bw</span></span></code></pre>
+<pre><code><span><span class="co">## 2026-12-15 15:25:19.194845 railMatrix: processing file SRP009615/bw/SRR389079.bw</span></span></code></pre>
+<pre><code><span><span class="co">## 2026-12-15 15:25:19.374992 railMatrix: processing file SRP009615/bw/SRR389080.bw</span></span></code></pre>
+<pre><code><span><span class="co">## 2026-12-15 15:25:19.575693 railMatrix: processing file SRP009615/bw/SRR389081.bw</span></span></code></pre>
+<pre><code><span><span class="co">## 2026-12-15 15:25:19.755588 railMatrix: processing file SRP009615/bw/SRR389082.bw</span></span></code></pre>
+<pre><code><span><span class="co">## 2026-12-15 15:25:19.928993 railMatrix: processing file SRP009615/bw/SRR389083.bw</span></span></code></pre>
+<pre><code><span><span class="co">## 2026-12-15 15:25:20.131772 railMatrix: processing file SRP009615/bw/SRR389084.bw</span></span></code></pre>
 <div class="sourceCode" id="cb123"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">exonMatrix</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/pkg/SummarizedExperiment/man/SummarizedExperiment-class.html" class="external-link">assays</a></span><span class="op">(</span><span class="va">exonRSE</span><span class="op">)</span><span class="op">$</span><span class="va">counts</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/dim.html" class="external-link">dim</a></span><span class="op">(</span><span class="va">exonMatrix</span><span class="op">)</span></span></code></pre></div>
@@ -1377,7 +1377,7 @@ events as shown below.</p>
 <span></span>
 <span><span class="co">## Download and load RSE object for SRP009615 study</span></span>
 <span><span class="fu"><a href="../reference/download_study.html">download_study</a></span><span class="op">(</span><span class="st">"SRP009615"</span>, type <span class="op">=</span> <span class="st">"rse-jx"</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:42:27 downloading file rse_jx.Rdata to</span></span>
+<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 15:25:20 downloading file rse_jx.Rdata to</span></span>
 <span><span class="co">## <span style="color: #0000BB;">SRP009615</span></span></span></code></pre>
 <div class="sourceCode" id="cb133"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/load.html" class="external-link">load</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/file.path.html" class="external-link">file.path</a></span><span class="op">(</span><span class="st">"SRP009615"</span>, <span class="st">"rse_jx.Rdata"</span><span class="op">)</span><span class="op">)</span></span>
@@ -1434,9 +1434,9 @@ thousand samples respectively).</p>
 <span><span class="op">)</span><span class="op">)</span></span>
 <span></span>
 <span><span class="fu"><a href="../reference/snaptron_query.html">snaptron_query</a></span><span class="op">(</span><span class="va">junctions</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:42:29 querying Snaptron</span></span>
-<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:42:29 processing results</span></span>
-<span><span class="co">## <span style="color: #BBBB00;">!</span> 2026-12-15 05:42:29 found no exon-exon junctions in Intropolis version srav1</span></span>
+<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 15:25:23 querying Snaptron</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 15:25:23 processing results</span></span>
+<span><span class="co">## <span style="color: #BBBB00;">!</span> 2026-12-15 15:25:23 found no exon-exon junctions in Intropolis version srav1</span></span>
 <span><span class="co">##   matching your query: this version uses hg19 coordinates.</span></span></code></pre>
 <pre><code><span><span class="co">## NULL</span></span></code></pre>
 <p>If you use <code><a href="../reference/snaptron_query.html">snaptron_query()</a></code> please cite <a href="http://snaptron.cs.jhu.edu" class="external-link">snaptron.cs.jhu.edu</a>.
@@ -1705,9 +1705,9 @@ Cheng, Chang, and Iannone, 2026)</li>
 <span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="st"><a href="https://yihui.org/knitr/" class="external-link">"knitr"</a></span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/pkg/knitr/man/knit.html" class="external-link">knit</a></span><span class="op">(</span><span class="st">"recount-quickstart.Rmd"</span>, tangle <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span></code></pre></div>
 <p>Date the vignette was generated.</p>
-<pre><code><span><span class="co">## [1] "2026-12-15 05:42:29 UTC"</span></span></code></pre>
+<pre><code><span><span class="co">## [1] "2026-12-15 15:25:24 UTC"</span></span></code></pre>
 <p>Wallclock time spent generating the vignette.</p>
-<pre><code><span><span class="co">## Time difference of 1.582 mins</span></span></code></pre>
+<pre><code><span><span class="co">## Time difference of 2.15 mins</span></span></code></pre>
 <p><code>R</code> session information.</p>
 <pre><code><span><span class="co">## <span style="color: #00BBBB; font-weight: bold;">─ Session info ───────────────────────────────────────────────────────────────────────────────────────────────────────</span></span></span>
 <span><span class="co">##  <span style="color: #555555; font-style: italic;">setting </span> <span style="color: #555555; font-style: italic;">value</span></span></span>
@@ -1811,9 +1811,9 @@ Cheng, Chang, and Iannone, 2026)</li>
 <span><span class="co">##  lubridate              1.9.5      <span style="color: #555555;">2026-02-04</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  magrittr               2.0.5      <span style="color: #555555;">2026-04-04</span> <span style="color: #555555;">[2]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  markdown               2.1        <span style="color: #555555;">2026-10-27</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
-<span><span class="co">##  Matrix                 1.7-7      <span style="color: #555555;">2026-12-07</span> <span style="color: #555555;">[3]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
+<span><span class="co">##  Matrix                 1.7-8      <span style="color: #555555;">2026-12-14</span> <span style="color: #555555;">[3]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  MatrixGenerics       * 1.26.0     <span style="color: #555555;">2026-11-23</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
-<span><span class="co">##  matrixStats          * 1.5.0      <span style="color: #555555;">2025-01-07</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
+<span><span class="co">##  matrixStats          * 1.6.0      <span style="color: #555555;">2026-12-14</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  memoise                2.0.1      <span style="color: #555555;">2021-11-26</span> <span style="color: #555555;">[2]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  nnet                   7.3-21     <span style="color: #555555;">2026-08-03</span> <span style="color: #555555;">[3]</span> <span style="color: #555555;">CRAN (R 4.6.2)</span></span></span>
 <span><span class="co">##  org.Hs.eg.db         * 3.24.6     <span style="color: #555555;">2026-12-14</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor</span></span></span>
@@ -1833,7 +1833,7 @@ Cheng, Chang, and Iannone, 2026)</li>
 <span><span class="co">##  Rcpp                   1.1.2      <span style="color: #555555;">2026-07-05</span> <span style="color: #555555;">[2]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  RCurl                  1.98-1.20  <span style="color: #555555;">2026-08-21</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  readr                  2.2.0      <span style="color: #555555;">2026-02-19</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
-<span><span class="co">##  recount              * 1.41.4     <span style="color: #555555;">2026-12-15</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor</span></span></span>
+<span><span class="co">##  recount              * 1.41.5     <span style="color: #555555;">2026-12-15</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor</span></span></span>
 <span><span class="co">##  RefManageR           * 1.4.0      <span style="color: #555555;">2022-09-30</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  regionReport         * 1.47.0     <span style="color: #555555;">2026-04-28</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
 <span><span class="co">##  rentrez                1.2.4      <span style="color: #555555;">2025-06-11</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
