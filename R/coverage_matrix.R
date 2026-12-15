@@ -47,7 +47,7 @@
 #'
 #' @importFrom utils read.table
 #' @import derfinder GenomicRanges RCurl BiocParallel
-#' SummarizedExperiment S4Vectors
+#' @import SummarizedExperiment S4Vectors
 #'
 #' @seealso [download_study], [findRegions][derfinder::findRegions],
 #' [railMatrix][derfinder::railMatrix]
