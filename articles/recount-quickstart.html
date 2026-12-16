@@ -103,7 +103,7 @@ CampusCenter for Computational Biology, Johns Hopkins
 University<br><a class="author_email" href="mailto:#"></a><a href="mailto:lcolladotor@gmail.com" class="email">lcolladotor@gmail.com</a>
       </address>
                   
-            <h4 data-toc-skip class="date">15 December 2026</h4>
+            <h4 data-toc-skip class="date">16 December 2026</h4>
       
       <small class="dont-index">Source: <a href="https://github.com/leekgroup/recount/blob/devel/vignettes/recount-quickstart.Rmd" class="external-link"><code>vignettes/recount-quickstart.Rmd</code></a></small>
       <div class="hidden name"><code>recount-quickstart.Rmd</code></div>
@@ -359,7 +359,7 @@ website</a> for related publications.</p>
 <span></span>
 <span><span class="co">## Make a report with the results</span></span>
 <span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="st"><a href="https://github.com/leekgroup/regionReport" class="external-link">"regionReport"</a></span><span class="op">)</span></span>
-<span><span class="fu"><a href="https://rdrr.io/pkg/regionReport/man/DESeq2Report.html" class="external-link">DESeq2Report</a></span><span class="op">(</span><span class="va">dds</span>,</span>
+<span><span class="fu"><a href="https://leekgroup.github.io/regionReport/reference/DESeq2Report.html" class="external-link">DESeq2Report</a></span><span class="op">(</span><span class="va">dds</span>,</span>
 <span>    res <span class="op">=</span> <span class="va">res</span>, project <span class="op">=</span> <span class="st">"SRP009615"</span>,</span>
 <span>    intgroup <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"group"</span>, <span class="st">"gene_target"</span><span class="op">)</span>, outdir <span class="op">=</span> <span class="st">"."</span>,</span>
 <span>    output <span class="op">=</span> <span class="st">"SRP009615-results"</span></span>
@@ -406,7 +406,7 @@ and Jaffe, 2017). An example analysis would like this:</p>
 <span><span class="fu"><a href="https://rdrr.io/pkg/BiocGenerics/man/plotMA.html" class="external-link">plotMA</a></span><span class="op">(</span><span class="va">res_ers</span>, main <span class="op">=</span> <span class="st">"DESeq2 results for SRP009615 (ER-level, chrY)"</span><span class="op">)</span></span>
 <span></span>
 <span><span class="co">## Create a more extensive exploratory report</span></span>
-<span><span class="fu"><a href="https://rdrr.io/pkg/regionReport/man/DESeq2Report.html" class="external-link">DESeq2Report</a></span><span class="op">(</span><span class="va">dds_ers</span>,</span>
+<span><span class="fu"><a href="https://leekgroup.github.io/regionReport/reference/DESeq2Report.html" class="external-link">DESeq2Report</a></span><span class="op">(</span><span class="va">dds_ers</span>,</span>
 <span>    res <span class="op">=</span> <span class="va">res_ers</span>,</span>
 <span>    project <span class="op">=</span> <span class="st">"SRP009615 (ER-level, chrY)"</span>,</span>
 <span>    intgroup <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"group"</span>, <span class="st">"gene_target"</span><span class="op">)</span>, outdir <span class="op">=</span> <span class="st">"."</span>,</span>
@@ -469,7 +469,7 @@ described in the <em>Annotation</em> section further down.</p>
 <div class="sourceCode" id="cb11"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Download the gene-level RangedSummarizedExperiment data</span></span>
 <span><span class="fu"><a href="../reference/download_study.html">download_study</a></span><span class="op">(</span><span class="va">project_info</span><span class="op">$</span><span class="va">project</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 19:21:03 downloading file rse_gene.Rdata to</span></span>
+<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:30:21 downloading file rse_gene.Rdata to</span></span>
 <span><span class="co">## <span style="color: #0000BB;">SRP009615</span></span></span></code></pre>
 <div class="sourceCode" id="cb13"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Load the data</span></span>
@@ -773,7 +773,7 @@ results if you used that package).</p>
 <div class="sourceCode" id="cb43"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Make a report with the results</span></span>
 <span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="st"><a href="https://github.com/leekgroup/regionReport" class="external-link">"regionReport"</a></span><span class="op">)</span></span>
-<span><span class="va">report</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/pkg/regionReport/man/DESeq2Report.html" class="external-link">DESeq2Report</a></span><span class="op">(</span><span class="va">dds</span>,</span>
+<span><span class="va">report</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://leekgroup.github.io/regionReport/reference/DESeq2Report.html" class="external-link">DESeq2Report</a></span><span class="op">(</span><span class="va">dds</span>,</span>
 <span>    res <span class="op">=</span> <span class="va">res</span>, project <span class="op">=</span> <span class="st">"SRP009615"</span>,</span>
 <span>    intgroup <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"group"</span>, <span class="st">"gene_target"</span><span class="op">)</span>, outdir <span class="op">=</span> <span class="st">"."</span>,</span>
 <span>    output <span class="op">=</span> <span class="st">"SRP009615-results"</span>, nBest <span class="op">=</span> <span class="fl">10</span>, nBestFeatures <span class="op">=</span> <span class="fl">2</span></span>
@@ -868,37 +868,39 @@ shown below for the same study we studied earlier.</p>
 <span><span class="co">## 2024-05-20 this doesn't seem to be working well. So this is a workaround to</span></span>
 <span><span class="co">## issue https://github.com/lawremi/rtracklayer/issues/83</span></span>
 <span><span class="fu"><a href="../reference/download_study.html">download_study</a></span><span class="op">(</span><span class="st">"SRP009615"</span>, type <span class="op">=</span> <span class="st">"mean"</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 19:21:28 downloading file mean_SRP009615.bw to</span></span>
+<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:30:47 downloading file mean_SRP009615.bw to</span></span>
 <span><span class="co">## <span style="color: #0000BB;">SRP009615/bw</span></span></span></code></pre>
 <div class="sourceCode" id="cb60"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/download_study.html">download_study</a></span><span class="op">(</span><span class="st">"SRP009615"</span>, type <span class="op">=</span> <span class="st">"samples"</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 19:21:58 downloading file SRR387777.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
-<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 19:22:01 downloading file SRR387778.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
-<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 19:22:05 downloading file SRR387779.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
-<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 19:22:09 downloading file SRR387780.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
-<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 19:22:13 downloading file SRR389077.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
-<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 19:22:15 downloading file SRR389078.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
-<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 19:22:19 downloading file SRR389079.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
-<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 19:22:23 downloading file SRR389080.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
-<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 19:22:26 downloading file SRR389081.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
-<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 19:22:30 downloading file SRR389082.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
-<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 19:22:33 downloading file SRR389083.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
-<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 19:22:36 downloading file SRR389084.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span></code></pre>
+<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:31:25 downloading file SRR387777.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:31:28 downloading file SRR387778.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:31:32 downloading file SRR387779.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:31:35 downloading file SRR387780.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:31:38 downloading file SRR389077.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:31:41 downloading file SRR389078.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:31:44 downloading file SRR389079.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:31:48 downloading file SRR389080.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:31:51 downloading file SRR389081.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:31:54 downloading file SRR389082.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:31:56 downloading file SRR389083.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:31:59 downloading file SRR389084.bw to <span style="color: #0000BB;">SRP009615/bw</span></span></span></code></pre>
 <div class="sourceCode" id="cb62"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Define expressed regions for study SRP009615, only for chromosome Y</span></span>
 <span><span class="va">regions</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/expressed_regions.html">expressed_regions</a></span><span class="op">(</span><span class="st">"SRP009615"</span>, <span class="st">"chrY"</span>,</span>
 <span>    cutoff <span class="op">=</span> <span class="fl">5L</span>,</span>
 <span>    maxClusterGap <span class="op">=</span> <span class="fl">3000L</span>, outdir <span class="op">=</span> <span class="st">"SRP009615"</span></span>
 <span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## 2026-12-15 19:22:39.314451 loadCoverage: loading BigWig file SRP009615/bw/mean_SRP009615.bw</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 19:22:39.450776 loadCoverage: applying the cutoff to the merged data</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 19:22:39.638438 filterData: originally there were 57227415 rows, now there are 57227415 rows. Meaning that 0 percent was filtered.</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 19:22:39.643247 findRegions: identifying potential segments</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 19:22:39.649381 findRegions: segmenting information</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 19:22:39.650133 .getSegmentsRle: segmenting with cutoff(s) 5</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 19:22:39.700653 findRegions: identifying candidate regions</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 19:22:41.156831 findRegions: identifying region clusters</span></span></code></pre>
-<div class="sourceCode" id="cb71"><pre class="downlit sourceCode r">
+<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:03 loadCoverage: loading BigWig file</span></span>
+<span><span class="co">##   SRP009615/bw/mean_SRP009615.bw</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:03 loadCoverage: applying the cutoff to the merged data</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:03 filterData: originally there were 57227415 rows, now</span></span>
+<span><span class="co">##   there are 57227415 rows. Meaning that 0 percent was filtered.</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:03 findRegions: identifying potential segments</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:03 findRegions: segmenting information</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:03 .getSegmentsRle: segmenting with cutoff(s) 5</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:03 findRegions: identifying candidate regions</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:05 findRegions: identifying region clusters</span></span></code></pre>
+<div class="sourceCode" id="cb64"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Briefly explore the resulting regions</span></span>
 <span><span class="va">regions</span></span></code></pre></div>
 <pre><code><span><span class="co">## GRanges object with 808 ranges and 6 metadata columns:</span></span>
@@ -942,42 +944,30 @@ matrix for these regions. We can do so using the function
 <code><a href="../reference/coverage_matrix.html">coverage_matrix()</a></code> from <em><a href="https://bioconductor.org/packages/3.24/recount" class="external-link">recount</a></em>
 as shown below. It returns a <em>RangedSummarizedExperiment</em>
 object.</p>
-<div class="sourceCode" id="cb73"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb66"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Compute coverage matrix for study SRP009615, only for chromosome Y</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/system.time.html" class="external-link">system.time</a></span><span class="op">(</span><span class="va">rse_ER</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/coverage_matrix.html">coverage_matrix</a></span><span class="op">(</span><span class="st">"SRP009615"</span>, <span class="st">"chrY"</span>, <span class="va">regions</span>, outdir <span class="op">=</span> <span class="st">"SRP009615"</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 19:22:42 downloading file SRP009615.tsv to <span style="color: #0000BB;">SRP009615</span></span></span>
-<span><span class="co">## 2026-12-15 19:22:44.184655 railMatrix: processing regions 1 to 808</span></span>
-<span><span class="co">## </span></span>
-<span><span class="co">## 2026-12-15 19:22:44.200033 railMatrix: processing file SRP009615/bw/SRR387777.bw</span></span>
-<span><span class="co">## </span></span>
-<span><span class="co">## 2026-12-15 19:22:44.346978 railMatrix: processing file SRP009615/bw/SRR387778.bw</span></span>
-<span><span class="co">## </span></span>
-<span><span class="co">## 2026-12-15 19:22:44.447103 railMatrix: processing file SRP009615/bw/SRR387779.bw</span></span>
-<span><span class="co">## </span></span>
-<span><span class="co">## 2026-12-15 19:22:44.552135 railMatrix: processing file SRP009615/bw/SRR387780.bw</span></span>
-<span><span class="co">## </span></span>
-<span><span class="co">## 2026-12-15 19:22:44.656643 railMatrix: processing file SRP009615/bw/SRR389077.bw</span></span>
-<span><span class="co">## </span></span>
-<span><span class="co">## 2026-12-15 19:22:44.76021 railMatrix: processing file SRP009615/bw/SRR389078.bw</span></span>
-<span><span class="co">## </span></span>
-<span><span class="co">## 2026-12-15 19:22:44.867688 railMatrix: processing file SRP009615/bw/SRR389079.bw</span></span>
-<span><span class="co">## </span></span>
-<span><span class="co">## 2026-12-15 19:22:44.968361 railMatrix: processing file SRP009615/bw/SRR389080.bw</span></span>
-<span><span class="co">## </span></span>
-<span><span class="co">## 2026-12-15 19:22:45.077968 railMatrix: processing file SRP009615/bw/SRR389081.bw</span></span>
-<span><span class="co">## </span></span>
-<span><span class="co">## 2026-12-15 19:22:45.179191 railMatrix: processing file SRP009615/bw/SRR389082.bw</span></span>
-<span><span class="co">## </span></span>
-<span><span class="co">## 2026-12-15 19:22:45.275058 railMatrix: processing file SRP009615/bw/SRR389083.bw</span></span>
-<span><span class="co">## </span></span>
-<span><span class="co">## 2026-12-15 19:22:45.386168 railMatrix: processing file SRP009615/bw/SRR389084.bw</span></span></code></pre>
+<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:06 downloading file SRP009615.tsv to <span style="color: #0000BB;">SRP009615</span></span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:07 railMatrix: processing regions 1 to 808</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:07 railMatrix: processing file SRP009615/bw/SRR387777.bw</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:07 railMatrix: processing file SRP009615/bw/SRR387778.bw</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:07 railMatrix: processing file SRP009615/bw/SRR387779.bw</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:07 railMatrix: processing file SRP009615/bw/SRR387780.bw</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:07 railMatrix: processing file SRP009615/bw/SRR389077.bw</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:07 railMatrix: processing file SRP009615/bw/SRR389078.bw</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:08 railMatrix: processing file SRP009615/bw/SRR389079.bw</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:08 railMatrix: processing file SRP009615/bw/SRR389080.bw</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:08 railMatrix: processing file SRP009615/bw/SRR389081.bw</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:08 railMatrix: processing file SRP009615/bw/SRR389082.bw</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:08 railMatrix: processing file SRP009615/bw/SRR389083.bw</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:08 railMatrix: processing file SRP009615/bw/SRR389084.bw</span></span></code></pre>
 <pre><code><span><span class="co">##    user  system elapsed </span></span>
-<span><span class="co">##   1.328   0.068   3.047</span></span></code></pre>
-<div class="sourceCode" id="cb76"><pre class="downlit sourceCode r">
+<span><span class="co">##   1.484   0.060   2.291</span></span></code></pre>
+<div class="sourceCode" id="cb69"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Explore the RSE a bit</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/dim.html" class="external-link">dim</a></span><span class="op">(</span><span class="va">rse_ER</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">## [1] 808  12</span></span></code></pre>
-<div class="sourceCode" id="cb78"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb71"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">rse_ER</span></span></code></pre></div>
 <pre><code><span><span class="co">## class: RangedSummarizedExperiment </span></span>
 <span><span class="co">## dim: 808 12 </span></span>
@@ -993,7 +983,7 @@ overlapping the regions and are scaled by default to a library size of
 40 million reads. For some differential expression methods, you might
 have to round this matrix into integers. We’ll use <em><a href="https://bioconductor.org/packages/3.24/DESeq2" class="external-link">DESeq2</a></em> to
 identify which expressed regions are differentially expressed.</p>
-<div class="sourceCode" id="cb80"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb73"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Round the coverage matrix to integers</span></span>
 <span><span class="va">covMat</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/Round.html" class="external-link">round</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/pkg/SummarizedExperiment/man/SummarizedExperiment-class.html" class="external-link">assays</a></span><span class="op">(</span><span class="va">rse_ER</span><span class="op">)</span><span class="op">$</span><span class="va">counts</span>, <span class="fl">0</span><span class="op">)</span></span></code></pre></div>
 <p>You can use <code>scale = FALSE</code> if you want the raw base-pair
@@ -1006,7 +996,7 @@ you want integer counts, use <code>round = TRUE</code>.</p>
 <p>We first need to get some phenotype information for these samples
 similar to the first analysis we did. We can get this data using
 <code><a href="../reference/download_study.html">download_study()</a></code>.</p>
-<div class="sourceCode" id="cb81"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb74"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Get phenotype data for study SRP009615</span></span>
 <span><span class="va">pheno</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/pkg/SummarizedExperiment/man/SummarizedExperiment-class.html" class="external-link">colData</a></span><span class="op">(</span><span class="va">rse_ER</span><span class="op">)</span></span>
 <span></span>
@@ -1084,7 +1074,7 @@ similar to the first analysis we did. We can get this data using
 <p>Now that we have the necessary data, we can construct a
 <code>DESeqDataSet</code> object using the function
 <code><a href="https://rdrr.io/pkg/DESeq2/man/DESeqDataSet.html" class="external-link">DESeqDataSetFromMatrix()</a></code> from <em><a href="https://bioconductor.org/packages/3.24/DESeq2" class="external-link">DESeq2</a></em>.</p>
-<div class="sourceCode" id="cb83"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb76"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Build a DESeqDataSet</span></span>
 <span><span class="va">dds_ers</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/pkg/DESeq2/man/DESeqDataSet.html" class="external-link">DESeqDataSetFromMatrix</a></span><span class="op">(</span></span>
 <span>    countData <span class="op">=</span> <span class="va">covMat</span>, colData <span class="op">=</span> <span class="va">pheno</span>,</span>
@@ -1103,7 +1093,7 @@ analysis<a class="anchor" aria-label="anchor" href="#deseq2-analysis"></a>
 the function <code><a href="https://rdrr.io/pkg/DESeq2/man/DESeq.html" class="external-link">DESeq()</a></code> from <em><a href="https://bioconductor.org/packages/3.24/DESeq2" class="external-link">DESeq2</a></em> to
 perform the differential expression analysis (between groups) as shown
 below.</p>
-<div class="sourceCode" id="cb86"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb79"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Perform differential expression analysis with DESeq2 at the ER-level</span></span>
 <span><span class="va">dds_ers</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/pkg/DESeq2/man/DESeq.html" class="external-link">DESeq</a></span><span class="op">(</span><span class="va">dds_ers</span>,</span>
 <span>    test <span class="op">=</span> <span class="st">"LRT"</span>, reduced <span class="op">=</span> <span class="op">~</span><span class="va">gene_target</span>,</span>
@@ -1115,11 +1105,11 @@ below.</p>
 <pre><code><span><span class="co">## mean-dispersion relationship</span></span></code></pre>
 <pre><code><span><span class="co">## final dispersion estimates</span></span></code></pre>
 <pre><code><span><span class="co">## fitting model and testing</span></span></code></pre>
-<div class="sourceCode" id="cb93"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb86"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">res_ers</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/pkg/DESeq2/man/results.html" class="external-link">results</a></span><span class="op">(</span><span class="va">dds_ers</span><span class="op">)</span></span></code></pre></div>
 <p>We can then visually explore the results as shown in Figure
 @ref(fig:maploters), like we did before in Figure @ref(fig:maplot).</p>
-<div class="sourceCode" id="cb94"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb87"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Explore results</span></span>
 <span><span class="fu"><a href="https://rdrr.io/pkg/BiocGenerics/man/plotMA.html" class="external-link">plotMA</a></span><span class="op">(</span><span class="va">res_ers</span>, main <span class="op">=</span> <span class="st">"DESeq2 results for SRP009615 (ER-level, chrY)"</span><span class="op">)</span></span></code></pre></div>
 <div class="figure">
@@ -1130,9 +1120,9 @@ using ER-level data (just chrY).
 </div>
 <p>We can also use <em><a href="https://bioconductor.org/packages/3.24/regionReport" class="external-link">regionReport</a></em>
 to create a more extensive exploratory report.</p>
-<div class="sourceCode" id="cb95"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb88"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Create the report</span></span>
-<span><span class="va">report2</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/pkg/regionReport/man/DESeq2Report.html" class="external-link">DESeq2Report</a></span><span class="op">(</span><span class="va">dds_ers</span>,</span>
+<span><span class="va">report2</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://leekgroup.github.io/regionReport/reference/DESeq2Report.html" class="external-link">DESeq2Report</a></span><span class="op">(</span><span class="va">dds_ers</span>,</span>
 <span>    res <span class="op">=</span> <span class="va">res_ers</span>,</span>
 <span>    project <span class="op">=</span> <span class="st">"SRP009615 (ER-level, chrY)"</span>,</span>
 <span>    intgroup <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"group"</span>, <span class="st">"gene_target"</span><span class="op">)</span>, outdir <span class="op">=</span> <span class="st">"."</span>,</span>
@@ -1154,7 +1144,7 @@ total length of exonic base pairs for that given gene and stored this
 information in the <code>bp_length</code> column. You can see below this
 information for the <code>rse_gene</code> object included in <em><a href="https://bioconductor.org/packages/3.24/recount" class="external-link">recount</a></em>.
 The <code><a href="https://rdrr.io/pkg/BiocGenerics/man/row_colnames.html" class="external-link">rownames()</a></code> are the Gencode <code>gene_id</code>.</p>
-<div class="sourceCode" id="cb96"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb89"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Gene annotation information</span></span>
 <span><span class="fu">rowRanges</span><span class="op">(</span><span class="va">rse_gene_SRP009615</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">## GRanges object with 58037 ranges and 3 metadata columns:</span></span>
@@ -1186,7 +1176,7 @@ The <code><a href="https://rdrr.io/pkg/BiocGenerics/man/row_colnames.html" class
 <span><span class="co">##    ENSG00000283699.1        60         MIR4481</span></span>
 <span><span class="co">##   -------</span></span>
 <span><span class="co">##   seqinfo: 25 sequences (1 circular) from an unspecified genome; no seqlengths</span></span></code></pre>
-<div class="sourceCode" id="cb98"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb91"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Also accessible via</span></span>
 <span><span class="fu"><a href="https://rdrr.io/pkg/SummarizedExperiment/man/SummarizedExperiment-class.html" class="external-link">rowData</a></span><span class="op">(</span><span class="va">rse_gene_SRP009615</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">## DataFrame with 58037 rows and 3 columns</span></span>
@@ -1207,12 +1197,12 @@ The <code><a href="https://rdrr.io/pkg/BiocGenerics/man/row_colnames.html" class
 correspond to the Gencode <code>gene_id</code>. You can add a
 <code>gene_id</code> column if you are interested in subsetting the
 whole <code>rse_exon</code> object.</p>
-<div class="sourceCode" id="cb100"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb93"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Get the rse_exon object for study SRP009615</span></span>
 <span><span class="fu"><a href="../reference/download_study.html">download_study</a></span><span class="op">(</span><span class="st">"SRP009615"</span>, type <span class="op">=</span> <span class="st">"rse-exon"</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 19:22:48 downloading file rse_exon.Rdata to</span></span>
+<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:11 downloading file rse_exon.Rdata to</span></span>
 <span><span class="co">## <span style="color: #0000BB;">SRP009615</span></span></span></code></pre>
-<div class="sourceCode" id="cb102"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb95"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/load.html" class="external-link">load</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/file.path.html" class="external-link">file.path</a></span><span class="op">(</span><span class="st">"SRP009615"</span>, <span class="st">"rse_exon.Rdata"</span><span class="op">)</span><span class="op">)</span></span>
 <span></span>
 <span><span class="co">## Annotation information</span></span>
@@ -1233,7 +1223,7 @@ whole <code>rse_exon</code> object.</p>
 <span><span class="co">##    ENSG00000283699.1    chr10   12653138-12653197      -</span></span>
 <span><span class="co">##   -------</span></span>
 <span><span class="co">##   seqinfo: 25 sequences (1 circular) from an unspecified genome; no seqlengths</span></span></code></pre>
-<div class="sourceCode" id="cb104"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb97"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Add a gene_id column</span></span>
 <span><span class="fu">rowRanges</span><span class="op">(</span><span class="va">rse_exon</span><span class="op">)</span><span class="op">$</span><span class="va">gene_id</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/pkg/BiocGenerics/man/row_colnames.html" class="external-link">rownames</a></span><span class="op">(</span><span class="va">rse_exon</span><span class="op">)</span></span>
 <span></span>
@@ -1275,7 +1265,7 @@ will be helpful.</p>
 easier to use <code><a href="../reference/coverage_matrix.html">coverage_matrix()</a></code> as shown below using the
 annotation information provided by the <em><a href="https://bioconductor.org/packages/3.24/EnsDb.Hsapiens.v79" class="external-link">EnsDb.Hsapiens.v79</a></em>
 package.</p>
-<div class="sourceCode" id="cb107"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb100"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Get the disjoint exons based on EnsDb.Hsapiens.v79 which matches hg38</span></span>
 <span><span class="va">exons</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/reproduce_ranges.html">reproduce_ranges</a></span><span class="op">(</span><span class="st">"exon"</span>, db <span class="op">=</span> <span class="st">"EnsDb.Hsapiens.v79"</span><span class="op">)</span></span>
 <span></span>
@@ -1284,30 +1274,30 @@ package.</p>
 <span><span class="fu"><a href="https://rdrr.io/pkg/GenomeInfoDb/man/seqlevelsStyle.html" class="external-link">seqlevelsStyle</a></span><span class="op">(</span><span class="va">exons</span><span class="op">)</span> <span class="op">&lt;-</span> <span class="st">"UCSC"</span></span></code></pre></div>
 <pre><code><span><span class="co">## Warning in (function (seqlevels, genome, new_style) : cannot switch some</span></span>
 <span><span class="co">## GRCh38's seqlevels from NCBI to UCSC style</span></span></code></pre>
-<div class="sourceCode" id="cb109"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb102"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Get the count matrix at the exon level for chrY</span></span>
 <span><span class="va">exons_chrY</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/pkg/GenomeInfoDb/man/seqlevels-wrappers.html" class="external-link">keepSeqlevels</a></span><span class="op">(</span><span class="va">exons</span>, <span class="st">"chrY"</span>, pruning.mode <span class="op">=</span> <span class="st">"coarse"</span><span class="op">)</span></span>
 <span><span class="va">exonRSE</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/coverage_matrix.html">coverage_matrix</a></span><span class="op">(</span><span class="st">"SRP009615"</span>, <span class="st">"chrY"</span>, <span class="fu"><a href="https://rdrr.io/pkg/BiocGenerics/man/unlist.html" class="external-link">unlist</a></span><span class="op">(</span><span class="va">exons_chrY</span><span class="op">)</span>,</span>
 <span>    chunksize <span class="op">=</span> <span class="fl">3000</span>, outdir <span class="op">=</span> <span class="st">"SRP009615"</span></span>
 <span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## 2026-12-15 19:23:02.218683 railMatrix: processing regions 1 to 2562</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 19:23:02.224691 railMatrix: processing file SRP009615/bw/SRR387777.bw</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 19:23:02.431755 railMatrix: processing file SRP009615/bw/SRR387778.bw</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 19:23:02.618127 railMatrix: processing file SRP009615/bw/SRR387779.bw</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 19:23:02.81192 railMatrix: processing file SRP009615/bw/SRR387780.bw</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 19:23:03.007014 railMatrix: processing file SRP009615/bw/SRR389077.bw</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 19:23:03.205431 railMatrix: processing file SRP009615/bw/SRR389078.bw</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 19:23:03.408041 railMatrix: processing file SRP009615/bw/SRR389079.bw</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 19:23:03.587906 railMatrix: processing file SRP009615/bw/SRR389080.bw</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 19:23:03.785664 railMatrix: processing file SRP009615/bw/SRR389081.bw</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 19:23:03.957131 railMatrix: processing file SRP009615/bw/SRR389082.bw</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 19:23:04.124613 railMatrix: processing file SRP009615/bw/SRR389083.bw</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-15 19:23:04.316132 railMatrix: processing file SRP009615/bw/SRR389084.bw</span></span></code></pre>
-<div class="sourceCode" id="cb123"><pre class="downlit sourceCode r">
+<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:24 railMatrix: processing regions 1 to 2562</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:24 railMatrix: processing file SRP009615/bw/SRR387777.bw</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:24 railMatrix: processing file SRP009615/bw/SRR387778.bw</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:24 railMatrix: processing file SRP009615/bw/SRR387779.bw</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:24 railMatrix: processing file SRP009615/bw/SRR387780.bw</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:25 railMatrix: processing file SRP009615/bw/SRR389077.bw</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:25 railMatrix: processing file SRP009615/bw/SRR389078.bw</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:25 railMatrix: processing file SRP009615/bw/SRR389079.bw</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:25 railMatrix: processing file SRP009615/bw/SRR389080.bw</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:25 railMatrix: processing file SRP009615/bw/SRR389081.bw</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:26 railMatrix: processing file SRP009615/bw/SRR389082.bw</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:26 railMatrix: processing file SRP009615/bw/SRR389083.bw</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:26 railMatrix: processing file SRP009615/bw/SRR389084.bw</span></span></code></pre>
+<div class="sourceCode" id="cb104"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">exonMatrix</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/pkg/SummarizedExperiment/man/SummarizedExperiment-class.html" class="external-link">assays</a></span><span class="op">(</span><span class="va">exonRSE</span><span class="op">)</span><span class="op">$</span><span class="va">counts</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/dim.html" class="external-link">dim</a></span><span class="op">(</span><span class="va">exonMatrix</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">## [1] 2562   12</span></span></code></pre>
-<div class="sourceCode" id="cb125"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb106"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">head</a></span><span class="op">(</span><span class="va">exonMatrix</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">##   SRR387777 SRR387778 SRR387779 SRR387780 SRR389077 SRR389078 SRR389079</span></span>
 <span><span class="co">## 1         0         0         0         0         0         0 0.0000000</span></span>
@@ -1323,7 +1313,7 @@ package.</p>
 <span><span class="co">## 4 0.0000000         0         0         0         0</span></span>
 <span><span class="co">## 5 0.6875641         0         0         0         0</span></span>
 <span><span class="co">## 6 0.0000000         0         0         0         0</span></span></code></pre>
-<div class="sourceCode" id="cb127"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb108"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Summary the information at the gene level for chrY</span></span>
 <span><span class="va">exon_gene</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/rep.html" class="external-link">rep</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/names.html" class="external-link">names</a></span><span class="op">(</span><span class="va">exons_chrY</span><span class="op">)</span>, <span class="fu"><a href="https://rdrr.io/pkg/S4Vectors/man/List-class.html" class="external-link">elementNROWS</a></span><span class="op">(</span><span class="va">exons_chrY</span><span class="op">)</span><span class="op">)</span></span>
 <span><span class="va">geneMatrix</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/pkg/BiocGenerics/man/do.call.html" class="external-link">do.call</a></span><span class="op">(</span><span class="va">rbind</span>, <span class="fu"><a href="https://rdrr.io/pkg/BiocGenerics/man/lapply.html" class="external-link">lapply</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/pkg/S4Vectors/man/splitAsList.html" class="external-link">split</a></span><span class="op">(</span></span>
@@ -1332,7 +1322,7 @@ package.</p>
 <span><span class="op">)</span>, <span class="va">colSums</span><span class="op">)</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/dim.html" class="external-link">dim</a></span><span class="op">(</span><span class="va">geneMatrix</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">## [1] 544  12</span></span></code></pre>
-<div class="sourceCode" id="cb129"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb110"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">head</a></span><span class="op">(</span><span class="va">geneMatrix</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">##                 SRR387777 SRR387778  SRR387779  SRR387780 SRR389077 SRR389078</span></span>
 <span><span class="co">## ENSG00000012817  9.791214 17.655826 17.8671773  6.7090447  4.832332  2.893332</span></span>
@@ -1372,14 +1362,14 @@ particular study, you can download the
 <em>RangedSummarizedExperiment</em> object at the exon-exon junctions
 level for that study. The objects we provide classify exon-exon junction
 events as shown below.</p>
-<div class="sourceCode" id="cb131"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb112"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="st"><a href="https://github.com/leekgroup/recount" class="external-link">"recount"</a></span><span class="op">)</span></span>
 <span></span>
 <span><span class="co">## Download and load RSE object for SRP009615 study</span></span>
 <span><span class="fu"><a href="../reference/download_study.html">download_study</a></span><span class="op">(</span><span class="st">"SRP009615"</span>, type <span class="op">=</span> <span class="st">"rse-jx"</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 19:23:04 downloading file rse_jx.Rdata to</span></span>
+<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:27 downloading file rse_jx.Rdata to</span></span>
 <span><span class="co">## <span style="color: #0000BB;">SRP009615</span></span></span></code></pre>
-<div class="sourceCode" id="cb133"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb114"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/load.html" class="external-link">load</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/file.path.html" class="external-link">file.path</a></span><span class="op">(</span><span class="st">"SRP009615"</span>, <span class="st">"rse_jx.Rdata"</span><span class="op">)</span><span class="op">)</span></span>
 <span></span>
 <span><span class="co">## Delete it if you don't need it anymore</span></span>
@@ -1390,7 +1380,7 @@ events as shown below.</p>
 <pre><code><span><span class="co">## </span></span>
 <span><span class="co">## alternative_end       annotated       exon_skip          fusion           novel </span></span>
 <span><span class="co">##           35601          140251            9513             489           26475</span></span></code></pre>
-<div class="sourceCode" id="cb135"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb116"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Potential gene fusions by chromosome</span></span>
 <span><span class="va">fusions</span> <span class="op">&lt;-</span> <span class="fu">rowRanges</span><span class="op">(</span><span class="va">rse_jx</span><span class="op">)</span><span class="op">[</span><span class="fu">rowRanges</span><span class="op">(</span><span class="va">rse_jx</span><span class="op">)</span><span class="op">$</span><span class="va">class</span> <span class="op">==</span> <span class="st">"fusion"</span><span class="op">]</span></span>
 <span><span class="va">fusions_by_chr</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/pkg/BiocGenerics/man/sort.html" class="external-link">sort</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/pkg/BiocGenerics/man/table.html" class="external-link">table</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/pkg/Seqinfo/man/seqinfo.html" class="external-link">seqnames</a></span><span class="op">(</span><span class="va">fusions</span><span class="op">)</span><span class="op">)</span>, decreasing <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span>
@@ -1399,7 +1389,7 @@ events as shown below.</p>
 <span><span class="co">##    61    54    37    31    27    26    26    24    22    22    21    20    20 </span></span>
 <span><span class="co">##  chrX chr14  chr4  chr9  chr8 chr15 chr20 chr13 chr21 chr18 </span></span>
 <span><span class="co">##    16    13    13    12    10     9     9     6     6     4</span></span></code></pre>
-<div class="sourceCode" id="cb137"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb118"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Genes with the most fusions</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">head</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/pkg/BiocGenerics/man/sort.html" class="external-link">sort</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/pkg/BiocGenerics/man/table.html" class="external-link">table</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/pkg/BiocGenerics/man/unlist.html" class="external-link">unlist</a></span><span class="op">(</span><span class="va">fusions</span><span class="op">$</span><span class="va">symbol_proposed</span><span class="op">)</span><span class="op">)</span>, decreasing <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">## </span></span>
@@ -1426,7 +1416,7 @@ and the exon-exon junctions were derived from a larger data set: about
 also be used to access the 30 million and 36 million exon-exon junctions
 derived from the GTEx and TCGA consortiums respectively (about 10 and 11
 thousand samples respectively).</p>
-<div class="sourceCode" id="cb139"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb120"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="st"><a href="https://bioconductor.org/packages/GenomicRanges" class="external-link">"GenomicRanges"</a></span><span class="op">)</span></span>
 <span><span class="va">junctions</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/pkg/GenomicRanges/man/GRanges-class.html" class="external-link">GRanges</a></span><span class="op">(</span>seqnames <span class="op">=</span> <span class="st">"chr2"</span>, <span class="fu"><a href="https://rdrr.io/pkg/IRanges/man/IRanges-constructor.html" class="external-link">IRanges</a></span><span class="op">(</span></span>
 <span>    start <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">28971711</span>, <span class="fl">29555082</span>, <span class="fl">29754983</span><span class="op">)</span>,</span>
@@ -1434,9 +1424,9 @@ thousand samples respectively).</p>
 <span><span class="op">)</span><span class="op">)</span></span>
 <span></span>
 <span><span class="fu"><a href="../reference/snaptron_query.html">snaptron_query</a></span><span class="op">(</span><span class="va">junctions</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 19:23:08 querying Snaptron</span></span>
-<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 19:23:08 processing results</span></span>
-<span><span class="co">## <span style="color: #BBBB00;">!</span> 2026-12-15 19:23:08 found no exon-exon junctions in Intropolis version srav1</span></span>
+<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:29 querying Snaptron</span></span>
+<span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:32:29 processing results</span></span>
+<span><span class="co">## <span style="color: #BBBB00;">!</span> 2026-12-16 15:32:29 found no exon-exon junctions in Intropolis version srav1</span></span>
 <span><span class="co">##   matching your query: this version uses hg19 coordinates.</span></span></code></pre>
 <pre><code><span><span class="co">## NULL</span></span></code></pre>
 <p>If you use <code><a href="../reference/snaptron_query.html">snaptron_query()</a></code> please cite <a href="http://snaptron.cs.jhu.edu" class="external-link">snaptron.cs.jhu.edu</a>.
@@ -1453,7 +1443,7 @@ package to access the FANTOM-CAT annotation that was merged with
 website or the <code><a href="../reference/download_study.html">recount::download_study()</a></code> function by
 specifying <code>type = 'rse-fc'</code>. See their manuscript for
 further details on how this annotation was derived.</p>
-<div class="sourceCode" id="cb142"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb123"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Example use of download_study()</span></span>
 <span><span class="co">## for downloading the FANTOM-CAT `rse_fc`</span></span>
 <span><span class="co">## file for a given study</span></span>
@@ -1472,7 +1462,7 @@ used for curating other tissues or projects. If you are interested in
 doing such a project and/or contributing curated metadata to the
 <code>recount</code> package via the <code><a href="../reference/add_metadata.html">add_metadata()</a></code>
 function please let us know.</p>
-<div class="sourceCode" id="cb143"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb124"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## recount-brain citation details</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/utils/citation.html" class="external-link">citation</a></span><span class="op">(</span><span class="st">"recount"</span><span class="op">)</span><span class="op">[</span><span class="fl">5</span><span class="op">]</span></span></code></pre></div>
 <pre><code><span><span class="co">## Frazee AC, Langmead B, Leek JT (2011). "ReCount: A multi-experiment</span></span>
@@ -1498,12 +1488,12 @@ function please let us know.</p>
 <p>If you are interested in downloading all the data you can do so using
 the <code>recount_url</code> data.frame included in the package. That
 is:</p>
-<div class="sourceCode" id="cb145"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb126"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Get data.frame with all the URLs</span></span>
 <span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="st"><a href="https://github.com/leekgroup/recount" class="external-link">"recount"</a></span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/dim.html" class="external-link">dim</a></span><span class="op">(</span><span class="va">recount_url</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">## [1] 97229     6</span></span></code></pre>
-<div class="sourceCode" id="cb147"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb128"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Explore URLs</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">head</a></span><span class="op">(</span><span class="va">recount_url</span><span class="op">$</span><span class="va">url</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">## [1] "http://duffel.rail.bio/recount/v2/DRP000366/counts_exon.tsv.gz"</span></span>
@@ -1515,7 +1505,7 @@ is:</p>
 <p>You can then download all the data using the
 <code><a href="../reference/download_study.html">download_study()</a></code> function or however you prefer to do so
 with <code>recount_url</code>.</p>
-<div class="sourceCode" id="cb149"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb130"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Download all files (will take a while! It's over 8 TB of data)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/pkg/BiocGenerics/man/lapply.html" class="external-link">sapply</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/pkg/BiocGenerics/man/unique.html" class="external-link">unique</a></span><span class="op">(</span><span class="va">recount_url</span><span class="op">$</span><span class="va">project</span><span class="op">)</span>, <span class="va">download_study</span>, type <span class="op">=</span> <span class="st">"all"</span><span class="op">)</span></span></code></pre></div>
 <p>You can find the code for the website at <a href="https://github.com/leekgroup/recount-website/tree/master/website" class="external-link">leekgroup/recount-website</a>
@@ -1593,7 +1583,7 @@ when working on SciServer.
 package have the <code>outdir</code> argument, which you can specify to
 use the data locally. Try using <code><a href="../reference/expressed_regions.html">expressed_regions()</a></code> in
 <em>SciServer</em> to get started with the following code:</p>
-<div class="sourceCode" id="cb150"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb131"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Expressed-regions SciServer example</span></span>
 <span><span class="va">regions</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/expressed_regions.html">expressed_regions</a></span><span class="op">(</span><span class="st">"SRP009615"</span>, <span class="st">"chrY"</span>,</span>
 <span>    cutoff <span class="op">=</span> <span class="fl">5L</span>,</span>
@@ -1696,7 +1686,7 @@ Cheng, Chang, and Iannone, 2026)</li>
 (Wickham, 2011)</li>
 </ul>
 <p>Code for creating the vignette</p>
-<div class="sourceCode" id="cb151"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb132"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Create the vignette</span></span>
 <span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="st"><a href="https://github.com/rstudio/rmarkdown" class="external-link">"rmarkdown"</a></span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/system.time.html" class="external-link">system.time</a></span><span class="op">(</span><span class="fu"><a href="https://pkgs.rstudio.com/rmarkdown/reference/render.html" class="external-link">render</a></span><span class="op">(</span><span class="st">"recount-quickstart.Rmd"</span>, <span class="st">"BiocStyle::html_document"</span><span class="op">)</span><span class="op">)</span></span>
@@ -1705,9 +1695,9 @@ Cheng, Chang, and Iannone, 2026)</li>
 <span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="st"><a href="https://yihui.org/knitr/" class="external-link">"knitr"</a></span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/pkg/knitr/man/knit.html" class="external-link">knit</a></span><span class="op">(</span><span class="st">"recount-quickstart.Rmd"</span>, tangle <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span></code></pre></div>
 <p>Date the vignette was generated.</p>
-<pre><code><span><span class="co">## [1] "2026-12-15 19:23:09 UTC"</span></span></code></pre>
+<pre><code><span><span class="co">## [1] "2026-12-16 15:32:30 UTC"</span></span></code></pre>
 <p>Wallclock time spent generating the vignette.</p>
-<pre><code><span><span class="co">## Time difference of 2.369 mins</span></span></code></pre>
+<pre><code><span><span class="co">## Time difference of 2.428 mins</span></span></code></pre>
 <p><code>R</code> session information.</p>
 <pre><code><span><span class="co">## <span style="color: #00BBBB; font-weight: bold;">─ Session info ───────────────────────────────────────────────────────────────────────────────────────────────────────</span></span></span>
 <span><span class="co">##  <span style="color: #555555; font-style: italic;">setting </span> <span style="color: #555555; font-style: italic;">value</span></span></span>
@@ -1719,7 +1709,7 @@ Cheng, Chang, and Iannone, 2026)</li>
 <span><span class="co">##  collate  en_US.UTF-8</span></span>
 <span><span class="co">##  ctype    en_US.UTF-8</span></span>
 <span><span class="co">##  tz       UTC</span></span>
-<span><span class="co">##  date     2026-12-15</span></span>
+<span><span class="co">##  date     2026-12-16</span></span>
 <span><span class="co">##  pandoc   3.14 @ /usr/bin/ (via rmarkdown)</span></span>
 <span><span class="co">##  quarto   1.10.19 @ /usr/local/bin/quarto</span></span>
 <span><span class="co">## </span></span>
@@ -1736,7 +1726,7 @@ Cheng, Chang, and Iannone, 2026)</li>
 <span><span class="co">##  BiocGenerics         * 0.60.1     <span style="color: #555555;">2026-12-01</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
 <span><span class="co">##  BiocIO                 1.24.0     <span style="color: #555555;">2026-11-23</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
 <span><span class="co">##  BiocManager            1.30.27    <span style="color: #555555;">2025-11-14</span> <span style="color: #555555;">[2]</span> <span style="color: #555555;">CRAN (R 4.6.2)</span></span></span>
-<span><span class="co">##  BiocParallel           1.48.0     <span style="color: #555555;">2026-11-23</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
+<span><span class="co">##  BiocParallel           1.48.0.1   <span style="color: #555555;">2026-11-23</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  BiocStyle            * 2.42.0     <span style="color: #555555;">2026-11-23</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
 <span><span class="co">##  Biostrings             2.82.0     <span style="color: #555555;">2026-11-23</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
 <span><span class="co">##  bit                    4.6.0      <span style="color: #555555;">2025-03-06</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
@@ -1760,8 +1750,8 @@ Cheng, Chang, and Iannone, 2026)</li>
 <span><span class="co">##  DBI                    1.4.0      <span style="color: #555555;">2026-11-30</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  DEFormats              1.42.0     <span style="color: #555555;">2026-11-23</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
 <span><span class="co">##  DelayedArray           0.40.0     <span style="color: #555555;">2026-11-23</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
-<span><span class="co">##  derfinder              1.48.0     <span style="color: #555555;">2026-11-23</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
-<span><span class="co">##  derfinderHelper        1.48.0     <span style="color: #555555;">2026-11-23</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
+<span><span class="co">##  derfinder              1.48.2     <span style="color: #555555;">2026-12-14</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
+<span><span class="co">##  derfinderHelper        1.48.1     <span style="color: #555555;">2026-12-14</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
 <span><span class="co">##  desc                   1.4.3      <span style="color: #555555;">2023-12-10</span> <span style="color: #555555;">[2]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  DESeq2               * 1.54.1     <span style="color: #555555;">2026-12-02</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
 <span><span class="co">##  digest                 0.6.39     <span style="color: #555555;">2025-11-19</span> <span style="color: #555555;">[2]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
@@ -1825,7 +1815,7 @@ Cheng, Chang, and Iannone, 2026)</li>
 <span><span class="co">##  plyr                   1.8.9      <span style="color: #555555;">2023-10-02</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  png                    0.1-9      <span style="color: #555555;">2026-03-15</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  ProtGenerics           1.46.0     <span style="color: #555555;">2026-11-23</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
-<span><span class="co">##  purrr                  1.2.2      <span style="color: #555555;">2026-04-10</span> <span style="color: #555555;">[2]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
+<span><span class="co">##  purrr                  1.3.0      <span style="color: #555555;">2026-12-15</span> <span style="color: #555555;">[2]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  qvalue                 2.46.0     <span style="color: #555555;">2026-11-23</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
 <span><span class="co">##  R6                     2.6.1      <span style="color: #555555;">2025-02-15</span> <span style="color: #555555;">[2]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  ragg                   1.6.0      <span style="color: #555555;">2026-12-09</span> <span style="color: #555555;">[2]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
@@ -1833,9 +1823,9 @@ Cheng, Chang, and Iannone, 2026)</li>
 <span><span class="co">##  Rcpp                   1.1.2      <span style="color: #555555;">2026-07-05</span> <span style="color: #555555;">[2]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  RCurl                  1.98-1.20  <span style="color: #555555;">2026-08-21</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  readr                  2.2.0      <span style="color: #555555;">2026-02-19</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
-<span><span class="co">##  recount              * 1.41.6     <span style="color: #555555;">2026-12-15</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor</span></span></span>
+<span><span class="co">##  recount              * 1.41.6     <span style="color: #555555;">2026-12-16</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor</span></span></span>
 <span><span class="co">##  RefManageR           * 1.4.0      <span style="color: #555555;">2022-09-30</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
-<span><span class="co">##  regionReport         * 1.47.0     <span style="color: #555555;">2026-04-28</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
+<span><span class="co">##  regionReport         * 1.48.1     <span style="color: #555555;">2026-12-14</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
 <span><span class="co">##  rentrez                1.2.4      <span style="color: #555555;">2025-06-11</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  reshape2               1.4.5      <span style="color: #555555;">2025-11-12</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  restfulr               0.0.17     <span style="color: #555555;">2026-06-11</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
@@ -1848,7 +1838,7 @@ Cheng, Chang, and Iannone, 2026)</li>
 <span><span class="co">##  RSQLite                3.54.1     <span style="color: #555555;">2026-11-28</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  rstudioapi             0.19.0     <span style="color: #555555;">2026-06-11</span> <span style="color: #555555;">[2]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  rtracklayer            1.73.0     <span style="color: #555555;">2026-04-28</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
-<span><span class="co">##  S4Arrays               1.14.0     <span style="color: #555555;">2026-11-23</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
+<span><span class="co">##  S4Arrays               1.14.1     <span style="color: #555555;">2026-12-14</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
 <span><span class="co">##  S4Vectors            * 0.52.1     <span style="color: #555555;">2026-12-01</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
 <span><span class="co">##  S7                     1.0.1      <span style="color: #555555;">2026-12-04</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  sass                   0.5.0      <span style="color: #555555;">2026-11-20</span> <span style="color: #555555;">[2]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
@@ -1856,7 +1846,7 @@ Cheng, Chang, and Iannone, 2026)</li>
 <span><span class="co">##  Seqinfo              * 1.4.0      <span style="color: #555555;">2026-11-23</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
 <span><span class="co">##  sessioninfo          * 1.2.4      <span style="color: #555555;">2026-06-04</span> <span style="color: #555555;">[2]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  SparseArray            1.14.0     <span style="color: #555555;">2026-12-08</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
-<span><span class="co">##  statmod                1.5.2      <span style="color: #555555;">2026-05-17</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
+<span><span class="co">##  statmod                1.5.3      <span style="color: #555555;">2026-12-15</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  stringi                1.8.9      <span style="color: #555555;">2026-08-04</span> <span style="color: #555555;">[2]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  stringr                1.6.0      <span style="color: #555555;">2025-11-04</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  SummarizedExperiment * 1.44.0     <span style="color: #555555;">2026-11-23</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
@@ -1867,7 +1857,7 @@ Cheng, Chang, and Iannone, 2026)</li>
 <span><span class="co">##  tidyselect             1.2.1      <span style="color: #555555;">2024-03-11</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  timechange             0.4.0      <span style="color: #555555;">2026-01-29</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  tzdb                   0.5.0      <span style="color: #555555;">2025-03-15</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
-<span><span class="co">##  UCSC.utils             1.10.0     <span style="color: #555555;">2026-11-23</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
+<span><span class="co">##  UCSC.utils             1.10.1     <span style="color: #555555;">2026-12-14</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
 <span><span class="co">##  VariantAnnotation      1.60.1     <span style="color: #555555;">2026-12-04</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
 <span><span class="co">##  vctrs                  0.7.4      <span style="color: #555555;">2026-12-10</span> <span style="color: #555555;">[2]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  withr                  3.0.3      <span style="color: #555555;">2026-06-19</span> <span style="color: #555555;">[2]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
@@ -2038,11 +2028,9 @@ for R</em>. R package version 1.98-1.20. 2026.</cite>
 <p>
 <a id="bib-wang2026biocparallel"></a><a href="#cite-wang2026biocparallel">[21]</a><cite>
 J. Wang, M. Morgan, V. Obenchain, et al. <em>BiocParallel: Bioconductor
-facilities for parallel evaluation</em>. R package version 1.48.0. 2026.
-DOI:
-<a href="https://doi.org/10.18129/B9.bioc.BiocParallel" class="external-link">10.18129/B9.bioc.BiocParallel</a>.
-URL:
-<a href="https://bioconductor.org/packages/BiocParallel" class="external-link">https://bioconductor.org/packages/BiocParallel</a>.</cite>
+facilities for parallel evaluation</em>. R package version 1.48.0.1.
+2026. URL:
+<a href="https://github.com/Bioconductor/BiocParallel" class="external-link">https://github.com/Bioconductor/BiocParallel</a>.</cite>
 </p>
 <p>
 <a id="bib-wickham2011testthat"></a><a href="#cite-wickham2011testthat">[22]</a><cite>

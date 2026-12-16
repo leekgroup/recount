@@ -82,7 +82,7 @@ defined by findRegions."><meta property="og:image" content="https://leekgroup.gi
     <p>This function uses the pre-computed mean coverage for a given SRA project to
 identify the expressed regions (ERs) for a given chromosome. It returns a
 <a href="https://rdrr.io/pkg/GenomicRanges/man/GRanges-class.html" class="external-link">GRanges-class</a> object with the expressed regions as
-defined by <a href="https://rdrr.io/pkg/derfinder/man/findRegions.html" class="external-link">findRegions</a>.</p>
+defined by <a href="https://lcolladotor.github.io/derfinder/reference/findRegions.html" class="external-link">findRegions</a>.</p>
     </div>
 
     <div id="ref-usage">
@@ -146,12 +146,12 @@ way.</p></dd>
     <div id="value">
     <h2>Value</h2>
     <p>A <a href="https://rdrr.io/pkg/GenomicRanges/man/GRanges-class.html" class="external-link">GRanges-class</a> object as created by
-<a href="https://rdrr.io/pkg/derfinder/man/findRegions.html" class="external-link">findRegions</a>.</p>
+<a href="https://lcolladotor.github.io/derfinder/reference/findRegions.html" class="external-link">findRegions</a>.</p>
     </div>
     <div id="see-also">
     <h2>See also</h2>
-    <div class="dont-index"><p><a href="download_study.html">download_study</a>, <a href="https://rdrr.io/pkg/derfinder/man/findRegions.html" class="external-link">findRegions</a>,
-<a href="https://rdrr.io/pkg/derfinder/man/railMatrix.html" class="external-link">railMatrix</a></p></div>
+    <div class="dont-index"><p><a href="download_study.html">download_study</a>, <a href="https://lcolladotor.github.io/derfinder/reference/findRegions.html" class="external-link">findRegions</a>,
+<a href="https://lcolladotor.github.io/derfinder/reference/railMatrix.html" class="external-link">railMatrix</a></p></div>
     </div>
     <div id="author">
     <h2>Author</h2>
@@ -164,21 +164,23 @@ way.</p></dd>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co">## Workaround for https://github.com/lawremi/rtracklayer/issues/83</span></span></span>
 <span class="r-in"><span><span class="fu"><a href="download_study.html">download_study</a></span><span class="op">(</span><span class="st">"SRP002001"</span>, type <span class="op">=</span> <span class="st">"mean"</span><span class="op">)</span></span></span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">ℹ</span> 2026-12-15 19:20:25 downloading file mean_SRP002001.bw to <span style="color: #0000BB;">SRP002001/bw</span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:29:44 downloading file mean_SRP002001.bw to <span style="color: #0000BB;">SRP002001/bw</span></span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="va">regions</span> <span class="op">&lt;-</span> <span class="fu">expressed_regions</span><span class="op">(</span><span class="st">"SRP002001"</span>, <span class="st">"chrY"</span>,</span></span>
 <span class="r-in"><span>    cutoff <span class="op">=</span> <span class="fl">5L</span>,</span></span>
 <span class="r-in"><span>    maxClusterGap <span class="op">=</span> <span class="fl">3000L</span>,</span></span>
 <span class="r-in"><span>    outdir <span class="op">=</span> <span class="st">"SRP002001"</span></span></span>
 <span class="r-in"><span><span class="op">)</span></span></span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 19:20:27.603954 loadCoverage: loading BigWig file SRP002001/bw/mean_SRP002001.bw</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 19:20:27.667367 loadCoverage: applying the cutoff to the merged data</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 19:20:27.684796 filterData: originally there were 57227415 rows, now there are 57227415 rows. Meaning that 0 percent was filtered.</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 19:20:27.686514 findRegions: identifying potential segments</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 19:20:27.68966 findRegions: segmenting information</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 19:20:27.690162 .getSegmentsRle: segmenting with cutoff(s) 5</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 19:20:27.694367 findRegions: identifying candidate regions</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> 2026-12-15 19:20:27.930454 findRegions: identifying region clusters</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:29:46 loadCoverage: loading BigWig file</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   SRP002001/bw/mean_SRP002001.bw</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:29:46 loadCoverage: applying the cutoff to the merged data</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:29:46 filterData: originally there were 57227415 rows, now</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   there are 57227415 rows. Meaning that 0 percent was filtered.</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:29:46 findRegions: identifying potential segments</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:29:46 findRegions: segmenting information</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:29:46 .getSegmentsRle: segmenting with cutoff(s) 5</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:29:46 findRegions: identifying candidate regions</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">ℹ</span> 2026-12-16 15:29:46 findRegions: identifying region clusters</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="kw">if</span> <span class="op">(</span><span class="cn">FALSE</span><span class="op">)</span> <span class="op">{</span> <span class="co"># \dontrun{</span></span></span>
 <span class="r-in"><span><span class="co">## Define the regions for multiple chrs</span></span></span>
